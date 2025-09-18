@@ -796,7 +796,7 @@ namespace Ecommerce.Presentaion
                     DropDownStyle = ComboBoxStyle.DropDownList
                 };
 
-                statusCombo.Items.AddRange(new[] { "Pending", "Processing", "Shipped", "Delivered", "Cancelled" });
+                statusCombo.Items.AddRange(new[] { "Processing", "Shipped", "Delivered"});
 
               
                 var currentIndex = statusCombo.Items.IndexOf(currentStatus);
@@ -885,7 +885,7 @@ namespace Ecommerce.Presentaion
                     DropDownStyle = ComboBoxStyle.DropDownList
                 };
 
-                statusCombo.Items.AddRange(new[] { "Pending", "Processing", "Shipped", "Delivered", "Cancelled" });
+                statusCombo.Items.AddRange(new[] { "Processing", "Shipped", "Delivered" });
                 statusCombo.SelectedIndex = 0;
 
                 var updateBtn = new Button()
@@ -953,7 +953,6 @@ namespace Ecommerce.Presentaion
                     Color statusColor = newStatus.ToLower() switch
                     {
                         "delivered" => Color.LightGreen,
-                        "cancelled" => Color.LightCoral,
                         "shipped" => Color.LightBlue,
                         "processing" => Color.LightYellow,
                         _ => Color.White
